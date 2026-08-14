@@ -338,6 +338,8 @@ public class SettingsFragment extends Fragment {
     }
 
     private void setupClickListeners(View root) {
+        root.findViewById(R.id.option_check_update).setOnClickListener(v ->
+                startActivity(new Intent(requireContext(), VersionHistoryActivity.class)));
         root.findViewById(R.id.option_theme).setOnClickListener(v -> showThemeDialog());
         root.findViewById(R.id.option_terminal_theme).setOnClickListener(v -> showTerminalThemeDialog());
         root.findViewById(R.id.option_login_browser).setOnClickListener(v -> openBrowserLogin());

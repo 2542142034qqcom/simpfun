@@ -17,9 +17,19 @@ android {
     namespace 'cn.jdnjk.simpfun'
     compileSdkVersion 36
 
+    def currentGitCommit = "unknown"
+    try {
+        currentGitCommit = providers.exec {
+            commandLine "git", "rev-parse", "--short=8", "HEAD"
+        }.standardOutput.asText.get().trim()
+    } catch (Exception ignored) {
+    }
+
     defaultConfig {
         buildConfigField "String", "VERSION_NAME", "\"1.1.5.1\""
         buildConfigField 'int', 'VERSION_CODE', "11515"
+        buildConfigField "String", "GIT_COMMIT", "\"${currentGitCommit}\""
+        buildConfigField "String", "GIT_REPOSITORY", "\"https://github.com/jdnjk/simpfun\""
         applicationId "cn.jdnjk.simpfun"
         minSdkVersion 23
         targetSdkVersion 35
