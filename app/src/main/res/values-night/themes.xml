@@ -106,6 +106,16 @@
         <item name="colorSurfaceContainerHigh">@color/apple_surfaceContainerHigh</item>
         <item name="colorSurfaceContainerHighest">@color/apple_surfaceContainerHighest</item>
         <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Simpfun.BottomSheet</item>
+        <item name="shapeAppearanceSmallComponent">@style/SimpfunAppleShapeSmall</item>
+        <item name="shapeAppearanceMediumComponent">@style/SimpfunAppleShapeMedium</item>
+        <item name="shapeAppearanceLargeComponent">@style/SimpfunAppleShapeLarge</item>
+        <item name="materialCardViewStyle">@style/Widget.Simpfun.Apple.CardView</item>
+        <item name="materialCardViewFilledStyle">@style/Widget.Simpfun.Apple.CardView.Filled</item>
+        <item name="materialCardViewElevatedStyle">@style/Widget.Simpfun.Apple.CardView.Elevated</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
     </style>
 
     <style name="Theme.Simpfun.Apple.Splash" parent="Theme.Simpfun.Apple">

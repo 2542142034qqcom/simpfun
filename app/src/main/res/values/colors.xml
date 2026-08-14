@@ -91,7 +91,7 @@
     <color name="apple_onErrorContainer">#410002</color>
     <color name="apple_background">#F2F2F7</color>
     <color name="apple_onBackground">#1C1C1E</color>
-    <color name="apple_surface">#F8F8FC</color>
+    <color name="apple_surface">#F2F2F7</color>
     <color name="apple_onSurface">#1C1C1E</color>
     <color name="apple_surfaceVariant">#E5E5EA</color>
     <color name="apple_onSurfaceVariant">#3A3A3C</color>
@@ -102,12 +102,12 @@
     <color name="apple_inverseOnSurface">#F2F2F7</color>
     <color name="apple_inversePrimary">#409CFF</color>
     <color name="apple_surfaceDim">#D9D9DE</color>
-    <color name="apple_surfaceBright">#F8F8FC</color>
+    <color name="apple_surfaceBright">#FFFFFF</color>
     <color name="apple_surfaceContainerLowest">#FFFFFF</color>
-    <color name="apple_surfaceContainerLow">#F2F2F7</color>
-    <color name="apple_surfaceContainer">#ECECF1</color>
-    <color name="apple_surfaceContainerHigh">#E6E6EB</color>
-    <color name="apple_surfaceContainerHighest">#E0E0E5</color>
+    <color name="apple_surfaceContainerLow">#FBFBFD</color>
+    <color name="apple_surfaceContainer">#F6F6F9</color>
+    <color name="apple_surfaceContainerHigh">#EFEFF3</color>
+    <color name="apple_surfaceContainerHighest">#E9E9EE</color>
     <color name="apple_primaryFixed">#D9EBFF</color>
     <color name="apple_onPrimaryFixed">#00224D</color>
     <color name="apple_primaryFixedDim">#A9D1FF</color>
