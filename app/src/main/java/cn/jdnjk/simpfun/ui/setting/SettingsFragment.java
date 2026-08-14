@@ -428,7 +428,7 @@ public class SettingsFragment extends Fragment {
     }
 
     private void showThemeDialog() {
-        String[] themeOptions = {"跟随系统", "浅色模式", "深色模式"};
+        String[] themeOptions = {"跟随系统", "浅色模式", "深色模式", "Apple 冰霜"};
         int currentTheme = themeManager.getThemeMode();
 
         new MaterialAlertDialogBuilder(requireContext())
@@ -436,6 +436,7 @@ public class SettingsFragment extends Fragment {
                 .setSingleChoiceItems(themeOptions, currentTheme, (dialog, which) -> {
                     themeManager.setThemeMode(which);
                     updateThemeDisplay();
+                    requireActivity().recreate();
                     dialog.dismiss();
                 })
                 .setNegativeButton("取消", null)
